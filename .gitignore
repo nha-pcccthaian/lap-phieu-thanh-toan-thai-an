@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+bang_gia.json
+_temp_*
+ocr_test.png
